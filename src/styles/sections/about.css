@@ -1,7 +1,11 @@
 .sc .ab { display: flex; flex-wrap: wrap; align-items: center; gap: 56px; }
-.sc .round { flex: 1 1 300px; max-width: 380px; aspect-ratio: 1 / 1; margin: 0 auto; border-radius: 50%; background: var(--sage); display: flex; align-items: center; justify-content: center; color: #6F8F7A; overflow: hidden; }
-.sc .round svg { width: 70px; height: 70px; fill: #8FA894; }
+/* Photo composition: portrait multiplied onto a sage disc (its white background disappears), chair-massage photo in an arch frame */
+.sc .ab-ph { position: relative; flex: 1 1 360px; max-width: 460px; margin: 0 auto; padding: 0 0 80px; }
+.sc .ab-disc { position: absolute; left: 10%; right: 0; top: 8%; aspect-ratio: 1 / 1; border-radius: 50%; background: var(--sage); }
+.sc .ab-portrait { position: relative; display: block; width: 90%; height: auto; margin-left: 10%; }
+.sc .ab-session { position: absolute; left: 0; bottom: 0; width: 40%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 35%; border-radius: 120px 120px 16px 16px; border: 6px solid var(--bg); box-shadow: 0 14px 34px rgba(42,58,50,.22); }
 .sc .ab-t { flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 16px; }
 .sc .ab-t .k { margin: 0; }
+.sc .ab-t .chips { margin-top: 4px; }
 .sc .lnk { display: inline-flex; align-items: center; gap: 8px; font-weight: 500; text-decoration: underline !important; text-underline-offset: 4px; }
 .sc .lnk svg { width: 16px; height: 16px; }

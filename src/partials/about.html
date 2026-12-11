@@ -1,10 +1,16 @@
 <section class="w sec" id="sc-about">
   <div class="ab">
-    <div class="round">{{> icons/leaf}}</div>
+    <div class="ab-ph">
+      <div class="ab-disc"></div>
+      <img class="ab-portrait" src="{{assetBaseUrl}}/img/sarina-portrait.webp" alt="{{about.photoAlt}}" width="545" height="796" loading="lazy">
+      <img class="ab-session" src="{{assetBaseUrl}}/img/sarina-session.jpg" alt="{{about.sessionAlt}}" width="598" height="962" loading="lazy">
+    </div>
     <div class="ab-t">
       <p class="k">{{about.kicker}}</p>
       <h2 class="d">{{about.title}}</h2>
       <p class="mu">{{about.text}}</p>
+      <p class="mu m-hide">{{about.text2}}</p>
+      <div class="chips">{{#each about.badges}}<span>{{.}}</span>{{/each}}</div>
       <a class="lnk" href="{{fqmUrl}}" target="_blank" rel="noopener">{{about.link}} {{> icons/arrow}}</a>
     </div>
   </div>

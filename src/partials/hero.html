@@ -6,10 +6,10 @@
       <p class="lead">{{hero.lead}}</p>
       <div class="row">
         <a class="btn pri" href="#" data-to="sc-book">{{hero.cta}} {{> icons/arrow}}</a>
-        <a class="btn ghost" href="https://wa.me/{{whatsappNumber}}?text={{waHello}}" target="_blank" rel="noopener">{{hero.cta2}}</a>
+        <a class="btn ghost" href="https://wa.me/{{whatsappNumber}}?text={{waHello}}" data-en="{{waHello}}" data-fr="{{waHelloFr}}" target="_blank" rel="noopener">{{hero.cta2}}</a>
       </div>
       <div class="chips m-hide">{{#each hero.chips}}<span>{{.}}</span>{{/each}}</div>
     </div>
-    <div class="arch glance"><!-- PHOTO: replace the icon with <img src="data:image/jpeg;base64,..." alt="Sarina"> -->{{> icons/leaf}}</div>
+    <div class="arch glance">{{> partials/hero-art}}</div>
   </div>
 </section>

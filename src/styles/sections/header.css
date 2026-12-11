@@ -4,7 +4,7 @@
 .sc .hd-wrap.is-fixed { position: fixed; top: 0; }
 .sc .hd { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-top: 20px; padding-bottom: 20px; transition: padding .25s; }
 .sc .is-stuck .hd { padding-top: 10px; padding-bottom: 10px; }
-.sc .logo { display: inline-flex; align-items: center; gap: 10px; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: 26px; letter-spacing: .04em; }
+.sc .logo { white-space: nowrap; display: inline-flex; align-items: center; gap: 10px; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: 26px; letter-spacing: .04em; }
 .sc .logo svg { width: 24px; height: 24px; color: #6F8F7A; fill: #8FA894; }
 .sc .nav { display: flex; align-items: center; gap: 28px; font-size: 15px; font-weight: 500; }
 .sc .nav a.l { position: relative; padding: 4px 0; }

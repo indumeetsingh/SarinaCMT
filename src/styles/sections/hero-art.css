@@ -1,0 +1,26 @@
+/* Hero illustration animation (CSS only, slow and calm). Switched off under prefers-reduced-motion. */
+.sc .scene .sun { transform-box: fill-box; transform-origin: center; animation: sc-breathe 7s ease-in-out infinite; }
+.sc .scene .ray { animation: sc-ray 8s ease-in-out infinite; }
+.sc .scene .lf { transform-box: fill-box; transform-origin: 50% 100%; animation: sc-sway 6s ease-in-out infinite; }
+.sc .scene .l2 { animation-delay: -2s; }
+.sc .scene .l3 { animation-delay: -4s; }
+.sc .scene .arms { animation: sc-press 5s ease-in-out infinite; }
+.sc .scene .breathe { transform-box: fill-box; transform-origin: 50% 100%; animation: sc-chest 5s ease-in-out infinite; }
+.sc .scene .can { transform-box: fill-box; transform-origin: center; animation: sc-breathe 3.5s ease-in-out infinite; }
+.sc .scene .flame { transform-box: fill-box; transform-origin: 50% 100%; animation: sc-flick 2.2s ease-in-out infinite; }
+.sc .scene .pt { opacity: 0; animation: sc-rise 9s ease-in-out infinite; }
+.sc .scene .p2 { animation-delay: -2s; }
+.sc .scene .p3 { animation-delay: -4s; }
+.sc .scene .p4 { animation-delay: -6s; }
+.sc .scene .p5 { animation-delay: -7.5s; }
+@keyframes sc-breathe { 0%, 100% { transform: scale(1); opacity: .9; } 50% { transform: scale(1.1); opacity: 1; } }
+@keyframes sc-ray { 0%, 100% { opacity: .08; } 50% { opacity: .2; } }
+@keyframes sc-sway { 0%, 100% { transform: rotate(-2.5deg); } 50% { transform: rotate(3deg); } }
+@keyframes sc-press { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(5px); } }
+@keyframes sc-chest { 0%, 100% { transform: scaleY(1); } 50% { transform: scaleY(1.035); } }
+@keyframes sc-flick { 0%, 100% { transform: scale(1, 1); opacity: .95; } 35% { transform: scale(.88, 1.12); } 70% { transform: scale(1.06, .92); opacity: 1; } }
+@keyframes sc-rise { 0% { transform: translateY(30px); opacity: 0; } 25% { opacity: .85; } 100% { transform: translateY(-90px); opacity: 0; } }
+@media (prefers-reduced-motion: reduce) {
+  .sc .scene .sun, .sc .scene .ray, .sc .scene .lf, .sc .scene .arms, .sc .scene .breathe, .sc .scene .can, .sc .scene .flame, .sc .scene .pt { animation: none; }
+  .sc .scene .pt { opacity: .6; }
+}

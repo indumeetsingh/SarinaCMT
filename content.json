@@ -1,116 +1,657 @@
 {
-  "_help": ["All words live here; links and contact details are in site.config.json.","A text can be a string or {\"full\":\"...\",\"short\":\"...\"} (phones show short).","Anything in [BRACKETS] is a placeholder to replace with real info."],
-  "announcement": { "text": "Mobile massage in Montréal", "cta": "Book a session" },
-  "nav": [
-    { "label": "Massage", "to": "sc-services" },
-    { "label": "Rates", "to": "sc-rates" },
-    { "label": "About", "to": "sc-about" },
-    { "label": "Reviews", "to": "sc-reviews" },
-    { "label": "FAQ", "to": "sc-faq" }
+  "_help": [
+    "All words live here; links and contact details are in site.config.json.",
+    "A text can be a string or {\"full\":\"...\",\"short\":\"...\"} (phones show short).",
+    "Anything in [BRACKETS] is a placeholder to replace with real info."
   ],
-  "navCta": "Book now",
+  "announcement": {
+    "text": {
+      "full": "Mobile massage in Montréal",
+      "fr": "Massothérapie mobile à Montréal"
+    },
+    "cta": {
+      "full": "Book a session",
+      "fr": "Réserver une séance"
+    }
+  },
+  "nav": [
+    {
+      "label": {
+        "full": "Massage",
+        "fr": "Massages"
+      },
+      "to": "sc-services"
+    },
+    {
+      "label": {
+        "full": "Rates",
+        "fr": "Tarifs"
+      },
+      "to": "sc-rates"
+    },
+    {
+      "label": {
+        "full": "About",
+        "fr": "À propos"
+      },
+      "to": "sc-about"
+    },
+    {
+      "label": {
+        "full": "Reviews",
+        "fr": "Avis"
+      },
+      "to": "sc-reviews"
+    },
+    {
+      "label": {
+        "full": "FAQ",
+        "fr": "FAQ"
+      },
+      "to": "sc-faq"
+    }
+  ],
+  "navCta": {
+    "full": "Book now",
+    "fr": "Réserver"
+  },
   "hero": {
-    "kicker": "Mobile massage therapy · Montréal",
-    "title": "Restorative massage, brought to your door.",
+    "kicker": {
+      "full": "Mobile massage therapy · Montréal",
+      "fr": "Massothérapie mobile · Montréal"
+    },
+    "title": {
+      "full": "Restorative massage, brought to your door.",
+      "fr": "Un massage réparateur, directement chez vous."
+    },
     "lead": {
       "full": "Swedish, therapeutic, prenatal and chair massage by a registered massage therapist, at your home or workplace in Ville Saint-Laurent and the West Island. No travel, no stress, just relief.",
-      "short": "A registered massage therapist who comes to your home or office in Ville Saint-Laurent and the West Island."
+      "short": "A registered massage therapist who comes to your home or office in Ville Saint-Laurent and the West Island.",
+      "fr": {
+        "full": "Massage suédois, thérapeutique, prénatal et sur chaise, offerts par une massothérapeute membre de la FQM, à votre domicile ou à votre lieu de travail à Ville Saint-Laurent et dans l'Ouest-de-l'Île. Sans déplacement, sans stress, juste du soulagement.",
+        "short": "Une massothérapeute membre de la FQM qui se déplace chez vous ou au bureau, à Ville Saint-Laurent et dans l'Ouest-de-l'Île."
+      }
     },
-    "cta": "Book a session",
-    "cta2": "Message on WhatsApp",
-    "chips": ["FQM registered", "Insurance receipts", "In-home & corporate"],
+    "cta": {
+      "full": "Book a session",
+      "fr": "Réserver une séance"
+    },
+    "cta2": {
+      "full": "Message on WhatsApp",
+      "fr": "Écrire sur WhatsApp"
+    },
+    "chips": [
+      {
+        "full": "FQM registered",
+        "fr": "Membre de la FQM"
+      },
+      {
+        "full": "Insurance receipts",
+        "fr": "Reçus d'assurance"
+      },
+      {
+        "full": "In-home & corporate",
+        "fr": "À domicile et en entreprise"
+      }
+    ],
     "photoLabel": "[PHOTO]"
   },
-  "trust": { "title": "Where I travel", "items": ["Ville Saint-Laurent", "West Island", "Montréal", "In-home", "Corporate chair massage"] },
+  "trust": {
+    "title": {
+      "full": "Where I travel",
+      "fr": "Où je me déplace"
+    },
+    "items": [
+      {
+        "full": "Ville Saint-Laurent",
+        "fr": "Ville Saint-Laurent"
+      },
+      {
+        "full": "West Island",
+        "fr": "Ouest-de-l'Île"
+      },
+      {
+        "full": "Montréal",
+        "fr": "Montréal"
+      },
+      {
+        "full": "In-home",
+        "fr": "À domicile"
+      },
+      {
+        "full": "Corporate chair massage",
+        "fr": "Massage sur chaise en entreprise"
+      }
+    ]
+  },
   "services": {
-    "kicker": "01 · Massage",
-    "title": "Choose the treatment your body is asking for.",
-    "intro": "Every session is tailored to you. Targeted work for the back, neck, shoulders and legs, with gentle joint mobilization where it helps.",
+    "kicker": {
+      "full": "01 · Massage",
+      "fr": "01 · Massages"
+    },
+    "title": {
+      "full": "Choose the treatment your body is asking for.",
+      "fr": "Choisissez le soin dont votre corps a besoin."
+    },
+    "intro": {
+      "full": "Every session is tailored to you. Targeted work for the back, neck, shoulders and legs, with gentle joint mobilization where it helps.",
+      "fr": "Chaque séance est adaptée à vous. Travail ciblé du dos, de la nuque, des épaules et des jambes, avec mobilisation articulaire douce au besoin."
+    },
     "cards": [
-      { "icon": "waves", "title": "Swedish", "desc": { "full": "Long, flowing strokes to melt tension and calm the nervous system.", "short": "Flowing strokes to melt tension." }, "includes": "Relaxing · Full body" },
-      { "icon": "target", "title": "Therapeutic", "desc": { "full": "Focused work on problem areas with gentle joint mobilization.", "short": "Focused work with gentle joint mobilization." }, "includes": "Back · Neck · Shoulders · Legs" },
-      { "icon": "heart", "title": "Prenatal", "desc": { "full": "Supportive, comfortable care for expecting mothers.", "short": "Comfortable care for expecting mothers." }, "includes": "Expecting mothers" },
-      { "icon": "chair", "title": "Chair massage", "desc": { "full": "Fully clothed and oil-free, ideal for workplaces and events.", "short": "Clothed, oil-free, perfect for offices." }, "includes": "Workplaces · Events" }
+      {
+        "icon": "waves",
+        "title": {
+          "full": "Swedish",
+          "fr": "Suédois"
+        },
+        "desc": {
+          "full": "Long, flowing strokes to melt tension and calm the nervous system.",
+          "short": "Flowing strokes to melt tension.",
+          "fr": {
+            "full": "De longs mouvements fluides pour dissiper la tension et apaiser le système nerveux.",
+            "short": "Mouvements fluides pour dissiper la tension."
+          }
+        },
+        "includes": {
+          "full": "Relaxing · Full body",
+          "fr": "Relaxant · Corps entier"
+        }
+      },
+      {
+        "icon": "target",
+        "title": {
+          "full": "Therapeutic",
+          "fr": "Thérapeutique"
+        },
+        "desc": {
+          "full": "Focused work on problem areas with gentle joint mobilization.",
+          "short": "Focused work with gentle joint mobilization.",
+          "fr": {
+            "full": "Travail ciblé sur les zones problématiques avec mobilisation articulaire douce.",
+            "short": "Travail ciblé avec mobilisation articulaire douce."
+          }
+        },
+        "includes": {
+          "full": "Back · Neck · Shoulders · Legs",
+          "fr": "Dos · Nuque · Épaules · Jambes"
+        }
+      },
+      {
+        "icon": "heart",
+        "title": {
+          "full": "Prenatal",
+          "fr": "Prénatal"
+        },
+        "desc": {
+          "full": "Supportive, comfortable care for expecting mothers.",
+          "short": "Comfortable care for expecting mothers.",
+          "fr": {
+            "full": "Soins confortables et adaptés pour les futures mamans.",
+            "short": "Soins confortables pour futures mamans."
+          }
+        },
+        "includes": {
+          "full": "Expecting mothers",
+          "fr": "Futures mamans"
+        }
+      },
+      {
+        "icon": "chair",
+        "title": {
+          "full": "Chair massage",
+          "fr": "Massage sur chaise"
+        },
+        "desc": {
+          "full": "Fully clothed and oil-free, ideal for workplaces and events.",
+          "short": "Clothed, oil-free, perfect for offices.",
+          "fr": {
+            "full": "Habillé et sans huile, idéal pour les milieux de travail et les événements.",
+            "short": "Habillé, sans huile, parfait au bureau."
+          }
+        },
+        "includes": {
+          "full": "Workplaces · Events",
+          "fr": "Milieux de travail · Événements"
+        }
+      }
     ]
   },
   "rates": {
-    "kicker": "02 · Rates",
-    "title": "Simple pricing, receipts included.",
-    "intro": "Insurance receipts are provided after every session.",
+    "kicker": {
+      "full": "02 · Rates",
+      "fr": "02 · Tarifs"
+    },
+    "title": {
+      "full": "Simple pricing, receipts included.",
+      "fr": "Des prix simples, reçus inclus."
+    },
+    "intro": {
+      "full": "Insurance receipts are provided after every session.",
+      "fr": "Un reçu d'assurance est remis après chaque séance."
+    },
     "items": [
-      { "label": "30 minutes", "price": "$65", "cls": "" },
-      { "label": "45 minutes", "price": "$80", "cls": "" },
-      { "label": "60 minutes", "price": "$110", "cls": "f" },
-      { "label": "75 minutes", "price": "$120", "cls": "" },
-      { "label": "90 minutes", "price": "$130", "cls": "" }
+      {
+        "label": {
+          "full": "30 minutes",
+          "fr": "30 minutes"
+        },
+        "price": {
+          "full": "$65",
+          "fr": "65 $"
+        },
+        "cls": ""
+      },
+      {
+        "label": {
+          "full": "45 minutes",
+          "fr": "45 minutes"
+        },
+        "price": {
+          "full": "$80",
+          "fr": "80 $"
+        },
+        "cls": ""
+      },
+      {
+        "label": {
+          "full": "60 minutes",
+          "fr": "60 minutes"
+        },
+        "price": {
+          "full": "$110",
+          "fr": "110 $"
+        },
+        "cls": "f"
+      },
+      {
+        "label": {
+          "full": "75 minutes",
+          "fr": "75 minutes"
+        },
+        "price": {
+          "full": "$120",
+          "fr": "120 $"
+        },
+        "cls": ""
+      },
+      {
+        "label": {
+          "full": "90 minutes",
+          "fr": "90 minutes"
+        },
+        "price": {
+          "full": "$130",
+          "fr": "130 $"
+        },
+        "cls": ""
+      }
     ],
-    "note": "Rates as listed on Instagram. [CONFIRM THEY ARE CURRENT]",
-    "corpTitle": "Wellness for your team",
-    "corpText": "On-site corporate chair massage. Packages start at $240.",
-    "corpCta": "Request a team quote"
+    "note": {
+      "full": "Rates as listed on Instagram. [CONFIRM THEY ARE CURRENT]",
+      "fr": "Tarifs tels qu'indiqués sur Instagram. [CONFIRMER QU'ILS SONT À JOUR]"
+    },
+    "corpTitle": {
+      "full": "Wellness for your team",
+      "fr": "Du bien-être pour votre équipe"
+    },
+    "corpText": {
+      "full": "On-site corporate chair massage. Packages start at $240.",
+      "fr": "Massage sur chaise en entreprise, sur place. Forfaits à partir de 240 $."
+    },
+    "corpCta": {
+      "full": "Request a team quote",
+      "fr": "Demander une soumission"
+    }
   },
   "process": {
-    "kicker": "03 · How it works",
-    "title": "Three easy steps.",
+    "kicker": {
+      "full": "03 · How it works",
+      "fr": "03 · Comment ça marche"
+    },
+    "title": {
+      "full": "Three easy steps.",
+      "fr": "Trois étapes simples."
+    },
     "steps": [
-      { "title": "Book", "desc": "Pick a time online or message on WhatsApp." },
-      { "title": "I come to you", "desc": "Sarina arrives and sets up a calm space." },
-      { "title": "Relax", "desc": "Enjoy your session, then get your receipt." }
+      {
+        "title": {
+          "full": "Book",
+          "fr": "Réservez"
+        },
+        "desc": {
+          "full": "Pick a time online or message on WhatsApp.",
+          "fr": "Choisissez une heure en ligne ou écrivez sur WhatsApp."
+        }
+      },
+      {
+        "title": {
+          "full": "I come to you",
+          "fr": "Je me déplace"
+        },
+        "desc": {
+          "full": "Sarina arrives and sets up a calm space.",
+          "fr": "Sarina arrive et aménage un espace apaisant."
+        }
+      },
+      {
+        "title": {
+          "full": "Relax",
+          "fr": "Détendez-vous"
+        },
+        "desc": {
+          "full": "Enjoy your session, then get your receipt.",
+          "fr": "Profitez de votre séance, puis recevez votre reçu."
+        }
+      }
     ]
   },
   "about": {
-    "kicker": "04 · About",
-    "title": "Hi, I'm Sarina.",
-    "text": "I'm a registered massage therapist with the Fédération québécoise des massothérapeutes, serving Ville Saint-Laurent and the West Island. [ADD 1-2 LINES ABOUT YOUR STORY AND TRAINING.]",
-    "link": "View my FQM profile",
-    "photoLabel": "[PORTRAIT]"
+    "kicker": {
+      "full": "04 · About",
+      "fr": "04 · À propos"
+    },
+    "title": {
+      "full": "Hi, I'm Sarina.",
+      "fr": "Bonjour, je suis Sarina."
+    },
+    "text": {
+      "full": "I'm a certified massage therapist with over 7 years of experience in customer service and a deep passion for wellness. I take pride in delivering every session with professionalism, close attention to detail and genuine care for my clients' well-being. My goal is to create a safe, personalized and relaxing experience that supports both your body and your mind.",
+      "short": "Certified massage therapist with 7+ years in customer service and a passion for wellness. Every session is safe, personalized and relaxing, for body and mind.",
+      "fr": {
+        "full": "Je suis massothérapeute certifiée, avec plus de 7 ans d'expérience en service à la clientèle et une véritable passion pour le bien-être. Je suis fière d'offrir chaque séance avec professionnalisme, un grand souci du détail et une attention sincère au bien-être de mes clients. Mon objectif : créer une expérience sécuritaire, personnalisée et relaxante qui soutient votre corps et votre esprit.",
+        "short": "Massothérapeute certifiée, 7 ans et plus en service à la clientèle et passionnée de bien-être. Chaque séance est sécuritaire, personnalisée et relaxante, pour le corps et l'esprit."
+      }
+    },
+    "link": {
+      "full": "View my FQM profile",
+      "fr": "Voir mon profil FQM"
+    },
+    "photoLabel": "[PORTRAIT]",
+    "text2": {
+      "full": "Member of the Fédération québécoise des massothérapeutes, serving Ville Saint-Laurent and the West Island.",
+      "fr": "Membre de la Fédération québécoise des massothérapeutes, au service de Ville Saint-Laurent et de l'Ouest-de-l'Île."
+    },
+    "badges": [
+      {
+        "full": "Certified massage therapist",
+        "fr": "Massothérapeute certifiée"
+      },
+      {
+        "full": "7+ years in customer service",
+        "fr": "7 ans et plus en service à la clientèle"
+      },
+      {
+        "full": "FQM member",
+        "fr": "Membre de la FQM"
+      },
+      {
+        "full": "Insurance receipts",
+        "fr": "Reçus d'assurance"
+      }
+    ],
+    "photoAlt": "Sarina Picard, massage therapist / massothérapeute",
+    "sessionAlt": "Sarina giving a chair massage / massage sur chaise"
   },
   "reviews": {
-    "kicker": "05 · Reviews",
-    "title": "Kind words from clients.",
+    "kicker": {
+      "full": "05 · Reviews",
+      "fr": "05 · Avis"
+    },
+    "title": {
+      "full": "Kind words from clients.",
+      "fr": "Ce que disent mes clients."
+    },
     "items": [
-      { "text": "[PASTE A REAL CLIENT REVIEW]", "name": "[First name]" },
-      { "text": "[PASTE A REAL CLIENT REVIEW]", "name": "[First name]" },
-      { "text": "[PASTE A REAL CLIENT REVIEW]", "name": "[First name]" }
+      {
+        "text": "Such an amazing massage! Super relaxing and exactly what I needed. Sarina was professional, kind, and really listened to what I wanted. I left feeling lighter and refreshed. Highly recommend!",
+        "name": "Dweezil Boron"
+      },
+      {
+        "text": "Very detailed oriented and reliable. She’ll be my go to for every massage session. Definitely recommend to anyone who’s looking for a very good massage therapist!",
+        "name": "Isabelle Cipro"
+      },
+      {
+        "text": "Sarina is THE BEST. she knows how to apply the right amount of pressure and is mindful of your aches and pains. Her massages are incredibly relaxing, she is very very good at what she does. I strongly recommend!!",
+        "name": "Afzia Q"
+      }
     ],
-    "cta": "Leave a Google review"
+    "cta": {
+      "full": "Leave a Google review",
+      "fr": "Laisser un avis Google"
+    }
   },
   "book": {
-    "kicker": "06 · Book",
-    "title": "Reserve your session.",
-    "onlineTitle": "Book online",
-    "onlineText": "See live availability and get an instant email confirmation.",
-    "onlineCta": "Open booking calendar",
-    "waTitle": "Or message on WhatsApp",
-    "serviceLabel": "Service",
-    "lengthLabel": "Length",
-    "services": [ { "t": "Swedish", "c": "on" }, { "t": "Therapeutic", "c": "" }, { "t": "Prenatal", "c": "" }, { "t": "Chair massage", "c": "" } ],
-    "lengths": [ { "t": "30 min", "c": "" }, { "t": "45 min", "c": "" }, { "t": "60 min", "c": "on" }, { "t": "75 min", "c": "" }, { "t": "90 min", "c": "" } ],
-    "waCta": "Send request on WhatsApp",
-    "waNote": "Opens WhatsApp with your choices filled in."
+    "kicker": {
+      "full": "06 · Book",
+      "fr": "06 · Réserver"
+    },
+    "title": {
+      "full": "Reserve your session.",
+      "fr": "Réservez votre séance."
+    },
+    "onlineTitle": {
+      "full": "Book online",
+      "fr": "Réserver en ligne"
+    },
+    "onlineText": {
+      "full": "See live availability and get an instant email confirmation.",
+      "fr": "Consultez les disponibilités en direct et recevez une confirmation immédiate par courriel."
+    },
+    "onlineCta": {
+      "full": "Open booking calendar",
+      "fr": "Ouvrir le calendrier de réservation"
+    },
+    "waTitle": {
+      "full": "Or message on WhatsApp",
+      "fr": "Ou écrivez sur WhatsApp"
+    },
+    "serviceLabel": {
+      "full": "Service",
+      "fr": "Service"
+    },
+    "lengthLabel": {
+      "full": "Length",
+      "fr": "Durée"
+    },
+    "services": [
+      {
+        "t": {
+          "full": "Swedish",
+          "fr": "Suédois"
+        },
+        "c": "on"
+      },
+      {
+        "t": {
+          "full": "Therapeutic",
+          "fr": "Thérapeutique"
+        },
+        "c": ""
+      },
+      {
+        "t": {
+          "full": "Prenatal",
+          "fr": "Prénatal"
+        },
+        "c": ""
+      },
+      {
+        "t": {
+          "full": "Chair massage",
+          "fr": "Massage sur chaise"
+        },
+        "c": ""
+      }
+    ],
+    "lengths": [
+      {
+        "t": {
+          "full": "30 min",
+          "fr": "30 min"
+        },
+        "c": ""
+      },
+      {
+        "t": {
+          "full": "45 min",
+          "fr": "45 min"
+        },
+        "c": ""
+      },
+      {
+        "t": {
+          "full": "60 min",
+          "fr": "60 min"
+        },
+        "c": "on"
+      },
+      {
+        "t": {
+          "full": "75 min",
+          "fr": "75 min"
+        },
+        "c": ""
+      },
+      {
+        "t": {
+          "full": "90 min",
+          "fr": "90 min"
+        },
+        "c": ""
+      }
+    ],
+    "waCta": {
+      "full": "Send request on WhatsApp",
+      "fr": "Envoyer la demande sur WhatsApp"
+    },
+    "waNote": {
+      "full": "Opens WhatsApp with your choices filled in.",
+      "fr": "Ouvre WhatsApp avec vos choix déjà remplis."
+    }
   },
   "faq": {
-    "kicker": "FAQ",
-    "title": "Good to know.",
+    "kicker": {
+      "full": "FAQ",
+      "fr": "FAQ"
+    },
+    "title": {
+      "full": "Good to know.",
+      "fr": "Bon à savoir."
+    },
     "items": [
-      { "q": "Do you provide insurance receipts?", "a": "Yes, after each session." },
-      { "q": "What do I need to prepare?", "a": "A quiet spot with a little space. [CONFIRM: table, linens, music.]" },
-      { "q": "Where do you travel?", "a": "Ville Saint-Laurent, the West Island and nearby Montréal. Message to check your address." },
-      { "q": "What is the cancellation policy?", "a": "[ADD YOUR POLICY]" }
+      {
+        "q": {
+          "full": "Do you provide insurance receipts?",
+          "fr": "Remettez-vous des reçus d'assurance ?"
+        },
+        "a": {
+          "full": "Yes, after each session.",
+          "fr": "Oui, après chaque séance."
+        }
+      },
+      {
+        "q": {
+          "full": "What do I need to prepare?",
+          "fr": "Que dois-je préparer ?"
+        },
+        "a": {
+          "full": "A quiet spot with a little space. [CONFIRM: table, linens, music.]",
+          "fr": "Un endroit calme avec un peu d'espace. [À CONFIRMER : table, draps, musique.]"
+        }
+      },
+      {
+        "q": {
+          "full": "Where do you travel?",
+          "fr": "Où vous déplacez-vous ?"
+        },
+        "a": {
+          "full": "Ville Saint-Laurent, the West Island and nearby Montréal. Message to check your address.",
+          "fr": "Ville Saint-Laurent, l'Ouest-de-l'Île et les environs de Montréal. Écrivez-moi pour vérifier votre adresse."
+        }
+      },
+      {
+        "q": {
+          "full": "What is the cancellation policy?",
+          "fr": "Quelle est la politique d'annulation ?"
+        },
+        "a": {
+          "full": "[ADD YOUR POLICY]",
+          "fr": "[AJOUTEZ VOTRE POLITIQUE]"
+        }
+      }
     ]
   },
   "footer": {
-    "tagline": "Mobile massage therapist in Montréal.",
-    "exploreTitle": "Explore",
-    "explore": [ { "label": "Massage", "to": "sc-services" }, { "label": "Rates", "to": "sc-rates" }, { "label": "About", "to": "sc-about" }, { "label": "Reviews", "to": "sc-reviews" } ],
-    "contactTitle": "Contact",
-    "waLink": "WhatsApp",
-    "bookLink": "Book online",
-    "igLink": "Instagram",
-    "fbLink": "Facebook",
-    "fqmLink": "FQM directory",
-    "legal": "© {{year}} {{legalName}}. All rights reserved.",
-    "backToTop": "Back to top"
+    "tagline": {
+      "full": "Mobile massage therapist in Montréal.",
+      "fr": "Massothérapeute mobile à Montréal."
+    },
+    "exploreTitle": {
+      "full": "Explore",
+      "fr": "Explorer"
+    },
+    "explore": [
+      {
+        "label": {
+          "full": "Massage",
+          "fr": "Massages"
+        },
+        "to": "sc-services"
+      },
+      {
+        "label": {
+          "full": "Rates",
+          "fr": "Tarifs"
+        },
+        "to": "sc-rates"
+      },
+      {
+        "label": {
+          "full": "About",
+          "fr": "À propos"
+        },
+        "to": "sc-about"
+      },
+      {
+        "label": {
+          "full": "Reviews",
+          "fr": "Avis"
+        },
+        "to": "sc-reviews"
+      }
+    ],
+    "contactTitle": {
+      "full": "Contact",
+      "fr": "Contact"
+    },
+    "waLink": {
+      "full": "WhatsApp",
+      "fr": "WhatsApp"
+    },
+    "bookLink": {
+      "full": "Book online",
+      "fr": "Réserver en ligne"
+    },
+    "igLink": {
+      "full": "Instagram",
+      "fr": "Instagram"
+    },
+    "fbLink": {
+      "full": "Facebook",
+      "fr": "Facebook"
+    },
+    "fqmLink": {
+      "full": "FQM directory",
+      "fr": "Répertoire de la FQM"
+    },
+    "legal": {
+      "full": "© {{year}} {{legalName}}. All rights reserved.",
+      "fr": "© {{year}} {{legalName}}. Tous droits réservés."
+    },
+    "backToTop": {
+      "full": "Back to top",
+      "fr": "Haut de page"
+    }
   },
   "floatLabel": "WhatsApp"
 }

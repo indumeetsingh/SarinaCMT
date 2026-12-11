@@ -22,9 +22,11 @@
   .sc .k { font-size: 12px; letter-spacing: .1em; }
   .sc .ann-txt { display: none; }
   .sc .hd { padding-top: 12px; padding-bottom: 12px; }
-  .sc .logo { font-size: 22px; }
+  .sc .logo { font-size: 19px; letter-spacing: .02em; gap: 6px; }
   .sc .pill { min-height: 40px; padding: 0 16px; font-size: 14px; }
   .sc .burger { width: 40px; height: 40px; }
+  .sc .lang { min-width: 40px; min-height: 40px; padding: 0 10px; font-size: 13px; }
+  .sc .hd-r { gap: 6px; }
   .sc .nav { padding: 4px 20px 16px; }
   .sc .hero { gap: 28px; padding-top: 20px; padding-bottom: 40px; }
   .sc h1 { font-size: 40px; }
@@ -49,7 +51,8 @@
   .sc ol h3 { font-size: 17px; }
   .sc ol p.mu { font-size: 14px; }
   .sc .ab { gap: 20px; }
-  .sc .round { max-width: 180px; flex-basis: 180px; margin: 0; }
+  .sc .ab-ph { max-width: 320px; padding-bottom: 64px; }
+  .sc .ab-session { width: 42%; border-width: 4px; border-radius: 90px 90px 12px 12px; }
   .sc .revs { grid-template-columns: 1fr; gap: 12px; margin: 24px 0 20px; }
   .sc .rev { padding: 22px; }
   .sc .bk { margin-top: 24px; gap: 14px; }

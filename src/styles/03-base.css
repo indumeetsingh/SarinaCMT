@@ -11,3 +11,10 @@
 .sc .dk { background: var(--ink); color: #fff !important; }
 .sc .wa { background: var(--wa); color: #10301C !important; font-weight: 600; }
 .sc .dark { background: var(--ink); color: #E4ECE6; }
+
+/* Language: both languages are in the page, the root's data-lang picks one */
+.sc .l-fr { display: none; }
+.sc[data-lang="fr"] .l-en { display: none; }
+.sc[data-lang="fr"] .l-fr { display: inline; }
+.sc .lang { min-width: 48px; min-height: 44px; padding: 0 14px; border-radius: 999px; border: 1.5px solid var(--line); background: none; color: var(--ink); font: 600 14px Jost, system-ui, sans-serif; letter-spacing: .06em; cursor: pointer; }
+.sc .lang:hover { border-color: var(--deep); }

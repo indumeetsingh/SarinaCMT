@@ -20,6 +20,7 @@ const CSS_FILES = [
   'styles/sections/announcement.css',
   'styles/sections/header.css',
   'styles/sections/hero.css',
+  'styles/sections/hero-art.css',
   'styles/sections/trust.css',
   'styles/sections/section.css',
   'styles/sections/services.css',
@@ -34,7 +35,7 @@ const CSS_FILES = [
   'styles/sections/motion.css',
   'styles/99-responsive.css',
 ];
-const JS_FILES = ['scripts/header.js', 'scripts/smooth-scroll.js', 'scripts/booking.js', 'scripts/motion.js'];
+const JS_FILES = ['scripts/header.js', 'scripts/smooth-scroll.js', 'scripts/lang.js', 'scripts/booking.js', 'scripts/motion.js'];
 
 // Every selector must be scoped under this class so nothing leaks into Carrd.
 const SCOPE = '.sc';
@@ -67,14 +68,21 @@ function lookup(path, stack) {
 // Lets authors type "&" in content; existing entities are left alone.
 const escapeAmp = (s) => s.replace(/&(?!(?:#\d+|#x[0-9a-fA-F]+|\w+);)/g, '&amp;');
 
+function renderFS(v, stack) {
+  const full = vars(escapeAmp(v.full), stack);
+  const short = v.short ? vars(escapeAmp(v.short), stack) : '';
+  return short ? `<span class="t-l">${full}</span><span class="t-s">${short}</span>` : full;
+}
+
 function value(path, stack) {
   const v = lookup(path, stack);
   if (v === undefined) throw new Error(`Unknown key {{${path}}} (add it to content.json or site.config.json)`);
   if (typeof v === 'string' || typeof v === 'number') return vars(escapeAmp(String(v)), stack);
   if (v !== null && typeof v === 'object' && 'full' in v) {
-    const full = vars(escapeAmp(v.full), stack);
-    const short = v.short ? vars(escapeAmp(v.short), stack) : '';
-    return short ? `<span class="t-l">${full}</span><span class="t-s">${short}</span>` : full;
+    const en = renderFS(v, stack);
+    if (v.fr === undefined) return en;
+    const fr = renderFS(typeof v.fr === 'string' ? { full: v.fr } : v.fr, stack);
+    return `<span class="l-en">${en}</span><span class="l-fr">${fr}</span>`;
   }
   throw new Error(`{{${path}}} is not text (use {{#each ${path}}} for lists)`);
 }
