@@ -651,6 +651,10 @@
     "backToTop": {
       "full": "Back to top",
       "fr": "Haut de page"
+    },
+    "poweredBy": {
+      "full": "Powered by",
+      "fr": "Propulsé par"
     }
   },
   "floatLabel": "WhatsApp"

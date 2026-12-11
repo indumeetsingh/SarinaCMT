@@ -5,4 +5,7 @@
 .sc .ft-col { display: flex; flex-direction: column; gap: 8px; }
 .sc .ft-h { color: #fff; font-weight: 600; margin-bottom: 4px; }
 .sc .ft-col a:hover { color: #fff; }
-.sc .ft-bot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; padding: 20px 0 28px; border-top: 1px solid rgba(255,255,255,.14); font-size: 13px; color: #C9D6CB; }
+.sc .ft-bot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; padding: 20px 0 84px; border-top: 1px solid rgba(255,255,255,.14); font-size: 13px; color: #C9D6CB; }
+.sc .pw { display: inline-flex; align-items: center; gap: 6px; color: #C9D6CB; }
+.sc .pw b { color: #fff; font-weight: 600; letter-spacing: .1em; }
+.sc .pw:hover b { text-decoration: underline; text-underline-offset: 3px; }
