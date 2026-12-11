@@ -1,0 +1,116 @@
+{
+  "_help": ["All words live here; links and contact details are in site.config.json.","A text can be a string or {\"full\":\"...\",\"short\":\"...\"} (phones show short).","Anything in [BRACKETS] is a placeholder to replace with real info."],
+  "announcement": { "text": "Mobile massage in Montréal", "cta": "Book a session" },
+  "nav": [
+    { "label": "Massage", "to": "sc-services" },
+    { "label": "Rates", "to": "sc-rates" },
+    { "label": "About", "to": "sc-about" },
+    { "label": "Reviews", "to": "sc-reviews" },
+    { "label": "FAQ", "to": "sc-faq" }
+  ],
+  "navCta": "Book now",
+  "hero": {
+    "kicker": "Mobile massage therapy · Montréal",
+    "title": "Restorative massage, brought to your door.",
+    "lead": {
+      "full": "Swedish, therapeutic, prenatal and chair massage by a registered massage therapist, at your home or workplace in Ville Saint-Laurent and the West Island. No travel, no stress, just relief.",
+      "short": "A registered massage therapist who comes to your home or office in Ville Saint-Laurent and the West Island."
+    },
+    "cta": "Book a session",
+    "cta2": "Message on WhatsApp",
+    "chips": ["FQM registered", "Insurance receipts", "In-home & corporate"],
+    "photoLabel": "[PHOTO]"
+  },
+  "trust": { "title": "Where I travel", "items": ["Ville Saint-Laurent", "West Island", "Montréal", "In-home", "Corporate chair massage"] },
+  "services": {
+    "kicker": "01 · Massage",
+    "title": "Choose the treatment your body is asking for.",
+    "intro": "Every session is tailored to you. Targeted work for the back, neck, shoulders and legs, with gentle joint mobilization where it helps.",
+    "cards": [
+      { "icon": "waves", "title": "Swedish", "desc": { "full": "Long, flowing strokes to melt tension and calm the nervous system.", "short": "Flowing strokes to melt tension." }, "includes": "Relaxing · Full body" },
+      { "icon": "target", "title": "Therapeutic", "desc": { "full": "Focused work on problem areas with gentle joint mobilization.", "short": "Focused work with gentle joint mobilization." }, "includes": "Back · Neck · Shoulders · Legs" },
+      { "icon": "heart", "title": "Prenatal", "desc": { "full": "Supportive, comfortable care for expecting mothers.", "short": "Comfortable care for expecting mothers." }, "includes": "Expecting mothers" },
+      { "icon": "chair", "title": "Chair massage", "desc": { "full": "Fully clothed and oil-free, ideal for workplaces and events.", "short": "Clothed, oil-free, perfect for offices." }, "includes": "Workplaces · Events" }
+    ]
+  },
+  "rates": {
+    "kicker": "02 · Rates",
+    "title": "Simple pricing, receipts included.",
+    "intro": "Insurance receipts are provided after every session.",
+    "items": [
+      { "label": "30 minutes", "price": "$65", "cls": "" },
+      { "label": "45 minutes", "price": "$80", "cls": "" },
+      { "label": "60 minutes", "price": "$110", "cls": "f" },
+      { "label": "75 minutes", "price": "$120", "cls": "" },
+      { "label": "90 minutes", "price": "$130", "cls": "" }
+    ],
+    "note": "Rates as listed on Instagram. [CONFIRM THEY ARE CURRENT]",
+    "corpTitle": "Wellness for your team",
+    "corpText": "On-site corporate chair massage. Packages start at $240.",
+    "corpCta": "Request a team quote"
+  },
+  "process": {
+    "kicker": "03 · How it works",
+    "title": "Three easy steps.",
+    "steps": [
+      { "title": "Book", "desc": "Pick a time online or message on WhatsApp." },
+      { "title": "I come to you", "desc": "Sarina arrives and sets up a calm space." },
+      { "title": "Relax", "desc": "Enjoy your session, then get your receipt." }
+    ]
+  },
+  "about": {
+    "kicker": "04 · About",
+    "title": "Hi, I'm Sarina.",
+    "text": "I'm a registered massage therapist with the Fédération québécoise des massothérapeutes, serving Ville Saint-Laurent and the West Island. [ADD 1-2 LINES ABOUT YOUR STORY AND TRAINING.]",
+    "link": "View my FQM profile",
+    "photoLabel": "[PORTRAIT]"
+  },
+  "reviews": {
+    "kicker": "05 · Reviews",
+    "title": "Kind words from clients.",
+    "items": [
+      { "text": "[PASTE A REAL CLIENT REVIEW]", "name": "[First name]" },
+      { "text": "[PASTE A REAL CLIENT REVIEW]", "name": "[First name]" },
+      { "text": "[PASTE A REAL CLIENT REVIEW]", "name": "[First name]" }
+    ],
+    "cta": "Leave a Google review"
+  },
+  "book": {
+    "kicker": "06 · Book",
+    "title": "Reserve your session.",
+    "onlineTitle": "Book online",
+    "onlineText": "See live availability and get an instant email confirmation.",
+    "onlineCta": "Open booking calendar",
+    "waTitle": "Or message on WhatsApp",
+    "serviceLabel": "Service",
+    "lengthLabel": "Length",
+    "services": [ { "t": "Swedish", "c": "on" }, { "t": "Therapeutic", "c": "" }, { "t": "Prenatal", "c": "" }, { "t": "Chair massage", "c": "" } ],
+    "lengths": [ { "t": "30 min", "c": "" }, { "t": "45 min", "c": "" }, { "t": "60 min", "c": "on" }, { "t": "75 min", "c": "" }, { "t": "90 min", "c": "" } ],
+    "waCta": "Send request on WhatsApp",
+    "waNote": "Opens WhatsApp with your choices filled in."
+  },
+  "faq": {
+    "kicker": "FAQ",
+    "title": "Good to know.",
+    "items": [
+      { "q": "Do you provide insurance receipts?", "a": "Yes, after each session." },
+      { "q": "What do I need to prepare?", "a": "A quiet spot with a little space. [CONFIRM: table, linens, music.]" },
+      { "q": "Where do you travel?", "a": "Ville Saint-Laurent, the West Island and nearby Montréal. Message to check your address." },
+      { "q": "What is the cancellation policy?", "a": "[ADD YOUR POLICY]" }
+    ]
+  },
+  "footer": {
+    "tagline": "Mobile massage therapist in Montréal.",
+    "exploreTitle": "Explore",
+    "explore": [ { "label": "Massage", "to": "sc-services" }, { "label": "Rates", "to": "sc-rates" }, { "label": "About", "to": "sc-about" }, { "label": "Reviews", "to": "sc-reviews" } ],
+    "contactTitle": "Contact",
+    "waLink": "WhatsApp",
+    "bookLink": "Book online",
+    "igLink": "Instagram",
+    "fbLink": "Facebook",
+    "fqmLink": "FQM directory",
+    "legal": "© {{year}} {{legalName}}. All rights reserved.",
+    "backToTop": "Back to top"
+  },
+  "floatLabel": "WhatsApp"
+}

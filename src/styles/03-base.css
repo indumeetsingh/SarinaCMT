@@ -1,0 +1,13 @@
+/* Layout + typography utilities + buttons */
+.sc .w { max-width: 1200px; margin: 0 auto; padding-left: 24px; padding-right: 24px; }
+.sc .d { font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 500; letter-spacing: -.01em; }
+.sc .k { font-size: 13px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: var(--acc); }
+.sc .mu { color: var(--mute); }
+.sc .t-s { display: none; }
+.sc .btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 52px; padding: 0 28px; border-radius: 999px; font-weight: 500; font-size: 16px; }
+.sc .btn svg { width: 18px; height: 18px; }
+.sc .pri { background: var(--deep); color: #fff !important; }
+.sc .ghost, .sc .ghost2 { border: 1.5px solid var(--deep) !important; color: var(--deep) !important; }
+.sc .dk { background: var(--ink); color: #fff !important; }
+.sc .wa { background: var(--wa); color: #10301C !important; font-weight: 600; }
+.sc .dark { background: var(--ink); color: #E4ECE6; }

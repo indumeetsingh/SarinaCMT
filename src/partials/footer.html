@@ -1,0 +1,27 @@
+<footer class="ft dark">
+  <div class="w">
+    <div class="ft-main">
+      <div class="ft-intro">
+        <a class="logo" href="#" data-to="sc-top">{{> icons/leaf}}{{brand}}</a>
+        <p class="ft-tag">{{footer.tagline}}</p>
+      </div>
+      <div class="ft-col">
+        <p class="ft-h">{{footer.exploreTitle}}</p>
+        {{#each footer.explore}}
+        <a href="#" data-to="{{to}}">{{label}}</a>
+        {{/each}}
+      </div>
+      <div class="ft-col">
+        <p class="ft-h">{{footer.contactTitle}}</p>
+        <a href="tel:{{phoneTel}}">{{phoneDisplay}}</a>
+        <a href="https://wa.me/{{whatsappNumber}}" target="_blank" rel="noopener">{{footer.waLink}}</a>
+        <a href="{{bookingUrl}}" target="_blank" rel="noopener">{{footer.bookLink}}</a>
+        <a href="{{instagramUrl}}" target="_blank" rel="noopener">{{footer.igLink}}</a>
+        <a href="{{facebookUrl}}" target="_blank" rel="noopener">{{footer.fbLink}}</a>
+        <a href="{{fqmUrl}}" target="_blank" rel="noopener">{{footer.fqmLink}}</a>
+        <span>{{location}}</span>
+      </div>
+    </div>
+    <div class="ft-bot"><p>{{footer.legal}}</p><a href="#" data-to="sc-top">{{footer.backToTop}}</a></div>
+  </div>
+</footer>

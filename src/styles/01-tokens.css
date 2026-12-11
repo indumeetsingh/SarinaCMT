@@ -1,0 +1,15 @@
+/* Design tokens + root container. Everything is scoped under .sc */
+.sc {
+  --ink: #2A3A32;   /* primary text / dark background */
+  --mute: #4E5E55;  /* secondary text */
+  --line: #CDBFA9;  /* borders */
+  --bg: #F6F1E9;   /* cream page */
+  --sand: #E8DCCB; /* sand band */
+  --sage: #C9D6CB; /* sage fill */
+  --deep: #3F5B4C; /* deep sage (buttons) */
+  --acc: #9A5440;   /* accent (clay) for small labels */
+  --wa: #25D366;
+  font-family: Jost, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  color: var(--ink); font-size: 17px; line-height: 1.6; text-align: left;
+  background: var(--bg); width: 100%; overflow: hidden; -webkit-text-size-adjust: 100%;
+}

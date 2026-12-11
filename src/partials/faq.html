@@ -1,0 +1,12 @@
+<section class="w sec" id="sc-faq">
+  <p class="k">{{faq.kicker}}</p>
+  <h2 class="d">{{faq.title}}</h2>
+  <div class="faq">
+    {{#each faq.items}}
+    <details>
+      <summary><h3>{{q}}</h3><span class="plus"></span></summary>
+      <p class="mu">{{a}}</p>
+    </details>
+    {{/each}}
+  </div>
+</section>

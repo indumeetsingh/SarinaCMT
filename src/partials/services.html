@@ -1,0 +1,15 @@
+<section class="w sec" id="sc-services">
+  <p class="k">{{services.kicker}}</p>
+  <h2 class="d">{{services.title}}</h2>
+  <p class="mu intro m-hide">{{services.intro}}</p>
+  <div class="cards">
+    {{#each services.cards}}
+    <article class="card">
+      <div class="ic">{{> icons/{{icon}}}}</div>
+      <h3>{{title}}</h3>
+      <p class="mu">{{desc}}</p>
+      <p class="inc">{{includes}}</p>
+    </article>
+    {{/each}}
+  </div>
+</section>

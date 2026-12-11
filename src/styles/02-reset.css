@@ -1,0 +1,4 @@
+/* Reset: neutralise Carrd's defaults inside our container */
+.sc * { box-sizing: border-box; }
+.sc h1, .sc h2, .sc h3, .sc p, .sc ol { margin: 0; padding: 0; }
+.sc a { color: inherit; text-decoration: none; border: 0; }

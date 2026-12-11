@@ -1,0 +1,14 @@
+{
+  "name": "sarinacmt-carrd-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Source for the SARINA CMT Carrd embed (sarinacmt.crd.co)",
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "build": "node scripts/build.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

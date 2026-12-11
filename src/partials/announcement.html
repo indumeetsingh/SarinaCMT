@@ -1,0 +1,12 @@
+<!-- Announcement bar: dismissable (remembered per visitor) -->
+<div class="ann" id="sc-ann">
+  <div class="w ann-in">
+    <a class="ann-msg" href="{{bookingUrl}}" target="_blank" rel="noopener"><span class="ann-dot"></span><span class="ann-txt">{{announcement.text}} · </span>{{announcement.cta}} {{> icons/arrow}}</a>
+    <div class="ann-r">
+      <a href="https://wa.me/{{whatsappNumber}}" target="_blank" rel="noopener" aria-label="WhatsApp">{{> icons/whatsapp}}</a>
+      <a href="{{instagramUrl}}" target="_blank" rel="noopener" aria-label="Instagram">{{> icons/instagram}}</a>
+      <a href="{{facebookUrl}}" target="_blank" rel="noopener" aria-label="Facebook">{{> icons/facebook}}</a>
+      <button class="ann-x" type="button" aria-label="Dismiss">{{> icons/close}}</button>
+    </div>
+  </div>
+</div>

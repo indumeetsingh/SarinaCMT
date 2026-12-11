@@ -1,0 +1,11 @@
+<!-- Reviews: replace the placeholders in content.json with REAL reviews only -->
+<section class="w sec" id="sc-reviews">
+  <p class="k">{{reviews.kicker}}</p>
+  <h2 class="d">{{reviews.title}}</h2>
+  <div class="revs">
+    {{#each reviews.items}}
+    <article class="rev"><p class="stars">★★★★★</p><p class="mu">{{text}}</p><b>{{name}}</b></article>
+    {{/each}}
+  </div>
+  <a class="btn ghost2" href="{{reviewUrl}}" target="_blank" rel="noopener">{{reviews.cta}}</a>
+</section>

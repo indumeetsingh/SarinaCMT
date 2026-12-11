@@ -1,0 +1,15 @@
+<!-- Sticky header. header.js adds .is-stuck on scroll and .is-open for the mobile menu -->
+<header class="hd-wrap" id="sc-header">
+  <div class="w hd">
+    <a class="logo" href="#" data-to="sc-top">{{> icons/leaf}}{{brand}}</a>
+    <nav class="nav" id="sc-nav" aria-label="Main">
+      {{#each nav}}
+      <a class="l" href="#" data-to="{{to}}">{{label}}</a>
+      {{/each}}
+    </nav>
+    <div class="hd-r">
+      <a class="pill" href="#" data-to="sc-book">{{navCta}}</a>
+      <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="sc-nav">{{> icons/menu}}{{> icons/close}}</button>
+    </div>
+  </div>
+</header>

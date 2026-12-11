@@ -1,0 +1,12 @@
+.sc .ann { background: var(--deep); color: #E4ECE6; font-size: 13px; }
+.sc .ann.is-hidden { display: none; }
+.sc .ann-in { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 40px; }
+.sc .ann-msg { display: inline-flex; align-items: center; gap: 8px; color: #fff; font-weight: 500; }
+.sc .ann-msg svg { width: 14px; height: 14px; }
+.sc .ann-txt { color: #C9D6CB; }
+.sc .ann-dot { width: 8px; height: 8px; border-radius: 999px; background: #86EFAC; flex: none; animation: sc-pulse 2s infinite; }
+.sc .ann-r { display: flex; align-items: center; gap: 2px; }
+.sc .ann-r a, .sc .ann-x { width: 30px; height: 30px; border-radius: 999px; display: flex; align-items: center; justify-content: center; color: #C9D6CB; background: none; border: 0; padding: 0; cursor: pointer; }
+.sc .ann-r a:hover, .sc .ann-x:hover { color: #fff; background: rgba(255,255,255,.12); }
+.sc .ann-r svg { width: 15px; height: 15px; }
+@keyframes sc-pulse { 0% { box-shadow: 0 0 0 0 rgba(134,239,172,.6); } 70% { box-shadow: 0 0 0 7px rgba(134,239,172,0); } 100% { box-shadow: 0 0 0 0 rgba(134,239,172,0); } }

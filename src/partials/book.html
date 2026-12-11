@@ -1,0 +1,21 @@
+<!-- Booking: Cal.com link + a WhatsApp request builder (booking.js fills the message) -->
+<section class="w sec" id="sc-book">
+  <p class="k">{{book.kicker}}</p>
+  <h2 class="d">{{book.title}}</h2>
+  <div class="bk">
+    <div class="bc">
+      <h3 class="d">{{book.onlineTitle}}</h3>
+      <p class="mu">{{book.onlineText}}</p>
+      <a class="btn pri" href="{{bookingUrl}}" target="_blank" rel="noopener">{{book.onlineCta}} {{> icons/arrow}}</a>
+    </div>
+    <div class="bc">
+      <h3 class="d">{{book.waTitle}}</h3>
+      <p class="lab">{{book.serviceLabel}}</p>
+      <div class="pills" id="sc-svc">{{#each book.services}}<button type="button" class="pl {{c}}">{{t}}</button>{{/each}}</div>
+      <p class="lab">{{book.lengthLabel}}</p>
+      <div class="pills" id="sc-len">{{#each book.lengths}}<button type="button" class="pl {{c}}">{{t}}</button>{{/each}}</div>
+      <a class="btn wa" id="sc-send" data-wa="{{whatsappNumber}}" href="https://wa.me/{{whatsappNumber}}" target="_blank" rel="noopener">{{book.waCta}} {{> icons/whatsapp}}</a>
+      <p class="mu note">{{book.waNote}}</p>
+    </div>
+  </div>
+</section>

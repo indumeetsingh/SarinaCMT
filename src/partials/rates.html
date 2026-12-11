@@ -1,0 +1,15 @@
+<section class="w sec" id="sc-rates">
+  <p class="k">{{rates.kicker}}</p>
+  <h2 class="d">{{rates.title}}</h2>
+  <p class="mu intro m-hide">{{rates.intro}}</p>
+  <div class="rates">
+    {{#each rates.items}}
+    <article class="rt {{cls}}"><span>{{label}}</span><b class="d">{{price}}</b></article>
+    {{/each}}
+  </div>
+  <p class="mu note m-hide">{{rates.note}}</p>
+  <div class="corp">
+    <div><h3 class="d">{{rates.corpTitle}}</h3><p>{{rates.corpText}}</p></div>
+    <a class="btn dk" href="https://wa.me/{{whatsappNumber}}?text={{waCorp}}" target="_blank" rel="noopener">{{rates.corpCta}} {{> icons/arrow}}</a>
+  </div>
+</section>

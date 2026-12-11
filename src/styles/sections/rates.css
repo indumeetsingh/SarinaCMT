@@ -1,0 +1,9 @@
+.sc .rates { display: grid; grid-template-columns: repeat(5, 1fr); gap: 16px; margin-top: 36px; }
+.sc .rt { border: 1.5px solid var(--line); border-radius: 22px; padding: 24px; display: flex; flex-direction: column; gap: 2px; color: var(--mute); }
+.sc .rt b { font-size: 44px; line-height: 1.1; font-weight: 600; color: var(--ink); }
+.sc .rt.f { background: var(--deep); border-color: var(--deep); color: #E4ECE6; }
+.sc .rt.f b { color: #fff; }
+.sc .note { margin-top: 14px; font-size: 14px; }
+.sc .corp { margin-top: 36px; background: var(--sage); border-radius: 28px; padding: 40px 44px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px; }
+.sc .corp h3 { font-size: 36px; line-height: 1.1; }
+.sc .corp p { color: #2F4439; margin-top: 8px; }

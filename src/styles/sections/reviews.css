@@ -1,0 +1,3 @@
+.sc .revs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin: 36px 0 28px; }
+.sc .rev { background: #fff; border-radius: 22px; padding: 28px; display: flex; flex-direction: column; gap: 12px; }
+.sc .stars { color: var(--acc); letter-spacing: 4px; }

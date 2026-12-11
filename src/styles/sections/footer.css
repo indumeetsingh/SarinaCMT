@@ -1,0 +1,8 @@
+.sc .ft { margin-top: 96px; padding-top: 56px; font-size: 15px; }
+.sc .ft-main { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 40px; padding-bottom: 40px; }
+.sc .ft .logo { color: #fff; }
+.sc .ft-tag { margin-top: 12px; color: #C9D6CB; max-width: 320px; }
+.sc .ft-col { display: flex; flex-direction: column; gap: 8px; }
+.sc .ft-h { color: #fff; font-weight: 600; margin-bottom: 4px; }
+.sc .ft-col a:hover { color: #fff; }
+.sc .ft-bot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; padding: 20px 0 28px; border-top: 1px solid rgba(255,255,255,.14); font-size: 13px; color: #C9D6CB; }

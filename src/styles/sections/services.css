@@ -1,0 +1,5 @@
+.sc .cards { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; margin-top: 36px; }
+.sc .card { background: var(--sand); border-radius: 22px; padding: 28px; display: flex; flex-direction: column; gap: 10px; }
+.sc .ic { width: 48px; height: 48px; border-radius: 14px; background: var(--bg); color: var(--deep); display: flex; align-items: center; justify-content: center; }
+.sc .card h3 { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 28px; font-weight: 600; line-height: 1.1; }
+.sc .inc { font-size: 13px; font-weight: 600; letter-spacing: .04em; color: var(--acc); }

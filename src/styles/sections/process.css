@@ -1,0 +1,4 @@
+.sc ol { list-style: none; counter-reset: sc-step; display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; margin-top: 36px; }
+.sc ol li { counter-increment: sc-step; }
+.sc .num::before { content: counter(sc-step); font-family: 'Cormorant Garamond', Georgia, serif; font-size: 54px; font-weight: 600; color: var(--acc); line-height: 1; }
+.sc ol h3 { font-size: 20px; font-weight: 600; margin-top: 6px; }

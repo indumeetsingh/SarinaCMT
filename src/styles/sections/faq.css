@@ -1,0 +1,10 @@
+.sc .faq { margin-top: 28px; max-width: 860px; border-bottom: 1px solid var(--line); }
+.sc .faq details { border-top: 1px solid var(--line); }
+.sc .faq summary { list-style: none; display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 20px 0; cursor: pointer; }
+.sc .faq summary::-webkit-details-marker { display: none; }
+.sc .faq h3 { font-size: 18px; font-weight: 600; }
+.sc .plus { position: relative; width: 16px; height: 16px; flex: none; }
+.sc .plus::before, .sc .plus::after { content: ""; position: absolute; left: 0; right: 0; top: 7px; height: 2px; background: var(--deep); transition: transform .25s; }
+.sc .plus::after { transform: rotate(90deg); }
+.sc details[open] .plus::after { transform: none; }
+.sc .faq p.mu { padding-bottom: 20px; max-width: 680px; }

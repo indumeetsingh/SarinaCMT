@@ -1,0 +1,5 @@
+/* Generic content section */
+.sc .sec { padding-top: 96px; padding-bottom: 24px; }
+.sc .sec > .k { margin-bottom: 10px; }
+.sc h2 { font-size: clamp(32px,3.8vw,46px); line-height: 1.1; max-width: 760px; }
+.sc .intro { margin-top: 12px; max-width: 620px; }
